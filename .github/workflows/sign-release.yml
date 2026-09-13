@@ -24,7 +24,7 @@ on:
       signing-mode:
         description: 'Windows signing backend (pfx is legacy/internal-PKI only)'
         required: true
-        default: pfx
+        default: azure-artifact-signing
         type: choice
         options:
           - azure-artifact-signing
